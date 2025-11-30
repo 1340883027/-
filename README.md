@@ -18,19 +18,3 @@ Lou
 相关链接：
 https://mp.weixin.qq.com/s/VTUdFB8SmJrHdOBf-nKmyA
 
-Declaration:
-Dear alumini, friends,
-Hi, this is Lou, the author of project "block RUC", once studied in RUC since 2022. Block RUC is the complete reconstruction of the Campus based on game Minecraft, which takes me nearly 1 whole year. Hope this could bring you memory, joy and suprise!
-This project is completely conducted by students, therefore, if there is any shortcoming, please parden.
-Lou
-
-Notice:
-1, the save file is based on game version 1.19.3, java Minecraft, and needs to be loaded on computers with Java environment.
-2, the save should be loaded with mods packages.
-3, please search for the way of downloading games, mods, saves on yourself if you have any troubles.
-
-Authority:
-Downloading, playing with and sharing is completely open. Copyright belongs to Lou and please don't use it for bussinese interest without permission.
-
-Relevant link:
-https://mp.weixin.qq.com/s/VTUdFB8SmJrHdOBf-nKmyA
